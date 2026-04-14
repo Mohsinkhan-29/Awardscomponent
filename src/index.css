@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+
+  .cursor-custom {
+    cursor: url('/image-removebg-preview.png') 16 16, pointer;
+  }
+
+  .scroll {
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-timeline: view();
+    animation-range: entry 30% cover 75%;
+  }
+
+  .left {
+    animation-name: appearleft;
+  }
+
+  .right {
+    animation-name: appearright;
+  }
+}
+
+@keyframes appearleft {
+  from {
+    transform: translateX(0px);
+  }
+  to {
+    transform: translateX(150px);
+  }
+}
+
+@keyframes appearright {
+  from {
+    transform: translateX(0px);
+  }
+  to {
+    transform: translateX(-150px);
+  }
+}
